@@ -17,7 +17,7 @@ A real-estate chat agent built the way a regulated business would need it: every
 | Project | What it is |
 |---|---|
 | [AI Governance & Technical Auditing Framework](https://github.com/kantorkid/AI-Governance-Technical-Auditing-Framework) | Bias, FGSM robustness, privacy and explainability tests on a face classifier, mapped to NIST AI RMF (team project) |
-| [security-labs](https://github.com/kantorkid/security-labs) | Offensive-security and network-defense lab case studies: EternalBlue, Snort/Splunk, Wi-Fi cracking, Wireshark forensics |
+| [security-labs](https://github.com/kantorkid/security-labs) | Offensive-security and network-defense lab case studies: EternalBlue, pfSense firewall, Snort/Splunk, Wi-Fi cracking, Wireshark forensics |
 | [AI SOP Agent](https://github.com/kantorkid/AI-SOP-Agent) | Claude-powered drafting tool for AI governance procedures |
 | [SWIFT-style settlement network](https://github.com/kantorkid/SWIFT_hyperledger_besu) | Permissioned four-validator Hyperledger Besu chain with contract-level access control and monitoring |
 | [AI Algorithms](https://github.com/kantorkid/AI-Algorithms) | Search, constraint satisfaction, game playing and a neural network in Python |
